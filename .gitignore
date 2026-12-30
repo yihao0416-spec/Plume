@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/schemas/
+publish/
+
+# Local Cargo mirror / machine config
+.cargo/config.toml
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Environment & IDE
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.idea/
